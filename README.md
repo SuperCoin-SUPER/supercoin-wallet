@@ -32,7 +32,7 @@ The official desktop wallet for the SuperCoin (SUPER) Proof-of-Stake network.
 
 SuperCoin (SUPER) has been a pure Proof-of-Stake cryptocurrency since wallet version 2.1.2 in August 2014, and the SuperCoin-Qt desktop wallet is the tool that runs it. The app keeps a copy of the SuperCoin blockchain and your private keys on your own computer, then signs every payment and every staking block there. Nobody else holds your balance, and no company can freeze it. When you hold SUPER in the desktop wallet, your coins are ready to stake while the app is open, you can send an anonymous SuperSend payment in a few clicks, and you can swap SUPER for BTC or USDT without moving coins to another service. The wallet is a full desktop app for Windows, macOS and Linux, so the same install, the same backup file and the same guides work across all three systems. Start from the release above, let the wallet synchronise, encrypt it and back up the wallet file before any coins arrive.
 
-## Main tasks in the wallet
+## Main tasks in the wallet.
 
 - Hold and receive SUPER. Open the Receive tab, create an address and share it. <a href="https://github.com/SuperCoin-SUPER/supercoin-wallet-guides/blob/HEAD/supercoin-wallet-receive.md">How to receive SuperCoin</a> shows the steps and the confirmation wait.
 - Send SUPER to any SuperCoin address. Check the address ends before you confirm, as <a href="https://github.com/SuperCoin-SUPER/supercoin-wallet-guides/blob/HEAD/supercoin-wallet-network-address.md">the SuperCoin network and address checks</a> explain.
